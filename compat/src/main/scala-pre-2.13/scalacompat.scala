@@ -1,8 +1,10 @@
 package spire.scalacompat
 
+import scala.annotation.unchecked.uncheckedOverride
+
 trait ScalaOrderingWrapperCompat[A] extends scala.math.Ordering[A] {
-  override def min(x:A, y:A): A = if (lt(x, y)) x else y
-  override def max(x:A, y:A): A = if (gt(x, y)) x else y
+  @uncheckedOverride def min[U <: A](x:U, y:U): U = if (lt(x, y)) x else y
+  @uncheckedOverride def max[U <: A](x:U, y:U): U = if (gt(x, y)) x else y
 }
 
 trait BuilderCompat[-A, +To] extends scala.collection.mutable.Builder[A, To] {
