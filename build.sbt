@@ -6,7 +6,7 @@ import sbtcrossproject.{CrossType, crossProject}
 ThisBuild / resolvers += Resolver.scalaNightlyRepository
 
 lazy val scalaVersions: Map[String, String] =
-  Map("2.11" -> "2.11.12", "2.12" -> "2.12.8", "2.13" -> "2.13.0-M5")
+  Map("2.11" -> "2.11.12", "2.12" -> "2.12.20", "2.13" -> "2.13.0-M5")
 
 lazy val scalaCheckVersion = "1.14.0"
 lazy val scalaTestVersion = "3.0.6"
